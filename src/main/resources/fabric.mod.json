@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autocandy",
+  "version": "${version}",
+  "name": "AutoCandy",
+  "description": "Te entrega caramelos de experiencia de Cobblemon en el inventario cada cierto tiempo.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.autocandy.AutoCandyMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.7.0"
+  }
+}
