@@ -6,6 +6,7 @@
   "description": "Te entrega caramelos de experiencia de Cobblemon en el inventario cada cierto tiempo.",
   "authors": ["Tu nombre"],
   "license": "MIT",
+  "icon": "assets/autocandy/icon.png",
   "environment": "*",
   "entrypoints": { "main": ["com.autocandy.AutoCandyMod"] },
   "depends": {
